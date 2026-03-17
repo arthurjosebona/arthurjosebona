@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**arthurjosebona/arthurjosebona** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Sobre mim
+Olá! Eu sou **Arthur José Bona**, atualmente tenho **17 anos**.  
+E estou cursando **Técnico em Desenvolvimento de Sistemas (3/4)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Habilidades & Tecnologias
+
+![My Skills](https://skillicons.dev/icons?i=java,python,git,github,vscode,mysql,hibernate,maven,arduino&theme=dark)
+
+## 📚 Aprendendo atualmente
+
+![My Skills](https://skillicons.dev/icons?i=html,css,js,spring,docker,&theme=dark)
+
+
+
+<br>
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arthurjosebona&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+<br>
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=arthurjosebona&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+<br>
+[![GitHub Streak](https://streak-stats.demolab.com/?user=arthurjosebona&theme=dark)](https://git.io/streak-stats)
