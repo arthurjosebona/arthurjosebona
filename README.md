@@ -1,23 +1,15 @@
-
-
-## Sobre mim
-Olá! Eu sou **Arthur José Bona**, atualmente tenho **17 anos**.  
-E estou cursando **Técnico em Desenvolvimento de Sistemas (3/4)**.
-
-## 💻 Habilidades & Tecnologias
-
-![My Skills](https://skillicons.dev/icons?i=java,python,git,github,vscode,mysql,hibernate,maven,arduino&theme=dark)
-
-## 📚 Aprendendo atualmente
-
-![My Skills](https://skillicons.dev/icons?i=html,css,js,spring,docker,&theme=dark)
-
-
-
+<a href="https://github.com/arthurjosebona/arthurjosebona">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthurjosebona/arthurjosebona/main/dark.svg">
+    <img alt="GitHub Profile README" src="https://raw.githubusercontent.com/arthurjosebona/arthurjosebona/main/light.svg">
+  </picture>
+  
+</a>
 <br>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=arthurjosebona&show_icons=true&theme=radical" alt="Estatísticas" />
+  <br>
+  <br>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arthurjosebona&layout=compact&theme=radical" alt="Linguagens mais usadas" />
+</p>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arthurjosebona&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-<br>
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=arthurjosebona&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-<br>
-[![GitHub Streak](https://streak-stats.demolab.com/?user=arthurjosebona&theme=dark)](https://git.io/streak-stats)
